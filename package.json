@@ -1,0 +1,19 @@
+{
+  "name": "imlo",
+  "version": "1.0.0",
+  "description": "Uzbek text toolkit: Cyrillic ⇄ Latin transliteration, oʻ/gʻ apostrophe fixing, numbers and money amounts in words. Zero dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": { ".": { "types": "./src/index.d.ts", "default": "./src/index.js" } },
+  "bin": { "imlo": "bin/imlo.js" },
+  "files": ["src", "bin", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["uzbek", "ozbek", "transliteration", "cyrillic", "latin", "lotin", "kirill", "number-to-words", "i18n", "nlp"],
+  "author": "Ismoil Rahmonov (https://ismoilrahmonov.com)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/rahmonovme/imlo.git" },
+  "bugs": { "url": "https://github.com/rahmonovme/imlo/issues" },
+  "homepage": "https://github.com/rahmonovme/imlo#readme"
+}
